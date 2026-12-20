@@ -1,0 +1,7 @@
+# Зависимости экспериментов с MNIST и CIFAR-10
+torch
+torchvision
+numpy
+matplotlib
+scikit-learn
+ipykernel

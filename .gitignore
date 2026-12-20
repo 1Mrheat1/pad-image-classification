@@ -1,0 +1,36 @@
+# Среда и редакторы
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+.ipynb_checkpoints/
+.idea/
+.vscode/
+.pytest_cache/
+.DS_Store
+Thumbs.db
+.env
+.env.*
+!.env.example
+
+# Локальные данные и результаты
+data/
+datasets/
+runs/
+outputs/
+weights/
+checkpoints/
+wandb/
+mlruns/
+*.pt
+*.pth
+*.ckpt
+*.safetensors
+*.onnx
+*.pkl
+*.log
+*.zip
+
+# Условие задания и локальный отчёт
+*.docx
+*.pdf
